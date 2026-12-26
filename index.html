@@ -1636,7 +1636,7 @@
                 const icsContent = [
                     'BEGIN:VCALENDAR',
                     'VERSION:2.0',
-                    'PRODID:-//Yassine et Meriem //Invitation de mariage//FR',
+                    'PRODID:-//Yacine et Meriem //Invitation de mariage//FR',
                     'CALSCALE:GREGORIAN',
                     'BEGIN:VTIMEZONE',
                     'TZID:Africa/Algiers',
@@ -1648,13 +1648,13 @@
                     'END:STANDARD',
                     'END:VTIMEZONE',
                     'BEGIN:VEVENT',
-                    'UID:' + Date.now() + '@yassine-meriem.com',
+                    'UID:' + Date.now() + '@yacine-meriem.com',
                     'DTSTAMP:' + stamp,
-                    'DTSTART;TZID=Africa/Algiers:20270104T220000',
-                    'DTEND;TZID=Africa/Algiers:20270105T010000',
-                    'SUMMARY:' + escapeICSText('Mariage de Yassine et Meriem'),
+                    'DTSTART;TZID=Africa/Algiers:20270104T160000',
+                    'DTEND;TZID=Africa/Algiers:20270104T120000',
+                    'SUMMARY:' + escapeICSText('Mariage de yacine et Meriem'),
                     'LOCATION:' + escapeICSText('Salle des fêtes Le Assil, Alger, Algérie'),
-                    'DESCRIPTION:' + escapeICSText('Célébration du mariage de Yassine et Meriem.'),
+                    'DESCRIPTION:' + escapeICSText('Célébration du mariage de yacine et Meriem.'),
                     'END:VEVENT',
                     'END:VCALENDAR',
                     ''
@@ -1666,7 +1666,7 @@
                 const downloadUrl = URL.createObjectURL(calendarBlob);
                 const downloadLink = document.createElement('a');
                 downloadLink.href = downloadUrl;
-                downloadLink.download = 'mariage-yassine-meriem.ics';
+                downloadLink.download = 'mariage-yacine-meriem.ics';
                 document.body.appendChild(downloadLink);
                 downloadLink.click();
                 downloadLink.remove();
